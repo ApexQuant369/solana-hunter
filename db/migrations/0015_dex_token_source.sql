@@ -1,0 +1,1 @@
+ALTER TYPE token_source ADD VALUE IF NOT EXISTS 'dex';

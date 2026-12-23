@@ -1,0 +1,22 @@
+{
+  "name": "@solanahunter/db",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Migrations & seed PostgreSQL untuk SolanaHunter",
+  "type": "module",
+  "scripts": {
+    "migrate": "tsx scripts/migrate.ts",
+    "seed": "tsx scripts/seed.ts",
+    "prepare:shadow": "tsx scripts/prepareShadow.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "pg": "^8.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/pg": "^8.11.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.5.0"
+  }
+}

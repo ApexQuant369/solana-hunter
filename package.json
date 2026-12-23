@@ -1,0 +1,23 @@
+{
+  "name": "solanahunter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SolanaHunter — sistem paper trading memecoin Solana (single user, tidak publik)",
+  "workspaces": [
+    "db",
+    "collector",
+    "engine",
+    "simulator",
+    "a1-engine",
+    "api",
+    "dashboard",
+    "packages/*"
+  ],
+  "scripts": {
+    "db:up": "docker compose up -d postgres",
+    "db:down": "docker compose down"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
